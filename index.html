@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Molly's Game — ARIA Accessibility Project</title>
+</head>
+<body>
+  
+  <header>
+    <h1>Exploring <em>Molly’s Game</em> with Web Accessibility</h1>
+    <p>
+      This page demonstrates how ARIA (Accessible Rich Internet Applications) tags can make web content accessible,
+      using the story of <strong>Molly Bloom</strong> — a woman who ran one of the world’s most exclusive high-stakes poker games.
+    </p>
+  </header>
+
+ 
+  <nav role="navigation" aria-label="Main Navigation">
+    <ul>
+      <li><a href="#about">About Molly’s Game</a></li>
+      <li><a href="#form">Fan Sign-Up</a></li>
+      <li><a href="#resources">Resources</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    
+    <section id="about">
+      <h2>About Molly’s Game</h2>
+      <p>
+        <em>Molly’s Game</em> is a biographical drama written and directed by Aaron Sorkin. 
+        It tells the true story of Molly Bloom, a former Olympic-class skier who became the operator of an underground
+        high-stakes poker empire frequented by celebrities, athletes, and billionaires.
+      </p>
+      <p>
+        The film explores ambition, power, and resilience — and it reminds us that every story deserves to be told accessibly.
+      </p>
+    </section>
+
+    
+    <section id="form">
+      <h2>Join the Molly’s Game Fan Club</h2>
+      <form>
+        
+        <input type="text" aria-label="Enter your full name" placeholder="Full Name" />
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="name@example.com" />
+
+       
+        <button type="submit" aria-label="Submit fan registration form">Join Now</button>
+      </form>
+    </section>
+
+    
+    <section id="resources">
+      <h2>Learn More</h2>
+      <p>
+        Want to dive deeper into Molly Bloom’s story?
+        
+        <a href="https://en.wikipedia.org/wiki/Molly%27s_Game_(film)" role="button">
+          Read Molly’s Game on Wikipedia
+        </a>
+      </p>
+    </section>
+  </main>
+
+  
+  <footer role="contentinfo">
+    <p>&copy; 2025 Molly’s Game Accessibility Project. Created for educational purposes.</p>
+  </footer>
+</body>
+</html>
